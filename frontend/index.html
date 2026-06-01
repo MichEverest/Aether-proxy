@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AetherProxy // Network Inspector</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="ambient-bg">
+        <div class="blob glow-1"></div>
+        <div class="blob glow-2"></div>
+    </div>
+
+    <main class="dashboard-container">
+        <header class="dashboard-header">
+            <div class="brand">
+                <h1>AETHER<span>PROXY</span></h1>
+                <p>Traffic Inspector & Async Reverse Proxy</p>
+            </div>
+            <div class="status-panel">
+                <span id="connection-status" class="badge disconnected">Desconectado</span>
+            </div>
+        </header>
+
+        <section class="metrics-grid">
+            <div class="metric-card">
+                <h3>Peticiones Totales</h3>
+                <p id="total-requests">0</p>
+            </div>
+            <div class="metric-card">
+                <h3>Datos Transmitidos</h3>
+                <p id="total-bytes">0 KB</p>
+            </div>
+        </section>
+
+        <section class="traffic-section">
+            <h2>Historial de Tráfico Interceptado</h2>
+            <div id="traffic-log" class="log-container">
+                <div class="empty-state">Esperando tráfico desde tu iPhone o navegador...</div>
+            </div>
+        </section>
+    </main>
+
+    <script src="app.js"></script>
+</body>
+</html>
